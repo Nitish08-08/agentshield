@@ -1,0 +1,22 @@
+{
+  "name": "agentshield",
+  "version": "0.1.0",
+  "description": "Open-source security gateway for AI agents using MCP tools",
+  "scripts": {
+    "gateway": "tsx gateway/src/index.ts",
+    "mock": "tsx attack-lab/mock-ticket-server.ts",
+    "demo": "tsx eval/demo-client.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  },
+  "type": "module",
+  "private": true
+}

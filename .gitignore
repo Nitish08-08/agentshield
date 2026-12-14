@@ -1,0 +1,6 @@
+node_modules/
+logs/*.jsonl
+attack-lab/outbox.jsonl
+dist/
+.env
+AgentShield_Project_Blueprint.pdf

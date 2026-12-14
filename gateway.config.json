@@ -1,0 +1,6 @@
+{
+  "upstream": {
+    "command": "npx",
+    "args": ["tsx", "attack-lab/mock-ticket-server.ts"]
+  }
+}
